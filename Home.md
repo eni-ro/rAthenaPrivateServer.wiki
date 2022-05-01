@@ -13,7 +13,6 @@
 3. `互換性`タブから`管理者としてこのプログラムを実行する`にチェックを付ける
 4. `VanillaLikePatcher.exe`を実行する
 5. 接続出来なかった場合、`ClientInfoUpdater.exe`を起動して`DNS IP更新`を選択後、再度`VanillaLikePatcher.exe`を実行する
-6. お好みでdataフォルダにあるカード巨大化パッチを解凍する
 
 ### 2.2 アカウント作成方法
 ログイン画面から作成できます  
