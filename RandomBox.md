@@ -29,7 +29,9 @@
 |  | 精霊王の宝冠[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/19426" rel=noreferrer>リンク</a> |
 | 中段 | インペリアルフェザー[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/18823" rel=noreferrer>リンク</a> |
 |  | ギャンブラーシール[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/5918" rel=noreferrer>リンク</a> |
+|  | セブン-イレブンヘッドホン[1] | 0.5% | <a href="https://www.divine-pride.net/database/item/410003" rel=noreferrer>リンク</a> |
 |  | 丹色のリボン[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/410096" rel=noreferrer>リンク</a> |
+|  | 星の眼帯[1] | 0.5% | <a href="https://www.divine-pride.net/database/item/19444" rel=noreferrer>リンク</a> |
 |  | 浮遊する太極玉[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/19380" rel=noreferrer>リンク</a> |
 |  | 熾天使の花冠[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/19138" rel=noreferrer>リンク</a> |
 |  | 鴉天狗の面[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/5933" rel=noreferrer>リンク</a> |
