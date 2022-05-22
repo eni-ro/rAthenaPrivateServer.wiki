@@ -41,6 +41,7 @@
 |  | 八卦の封呪[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/19499" rel=noreferrer>リンク</a> |
 |  | 守護騎士の首飾り[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/19246" rel=noreferrer>リンク</a> |
 |  | 暴徒のスカーフ[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/28502" rel=noreferrer>リンク</a> |
+|  | 隷属の首輪[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/420006" rel=noreferrer>リンク</a> |
 | 鎧 | イルシオンスーツI[1] | 0.5% | <a href="https://www.divine-pride.net/database/item/15376" rel=noreferrer>リンク</a> |
 |  | イルシオンスーツII[1] | 0.5% | <a href="https://www.divine-pride.net/database/item/15377" rel=noreferrer>リンク</a> |
 |  | エクセリオンスーツ[0] | 0.5% | <a href="https://www.divine-pride.net/database/item/15128" rel=noreferrer>リンク</a> |
