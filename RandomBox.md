@@ -10,7 +10,6 @@
 |  | セリーヌのリボン[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/18849" rel=noreferrer>リンク</a> |
 |  | ファフニールヘルム[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/400177" rel=noreferrer>リンク</a> |
 |  | ファントムオブマスカレード[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/19497" rel=noreferrer>リンク</a> |
-|  | ポルックスクラウン[0] | 0.7% | <a href="https://www.divine-pride.net/database/item/15823" rel=noreferrer>リンク</a> |
 |  | ライオットチップ[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/5965" rel=noreferrer>リンク</a> |
 |  | リス耳フード帽[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/19140" rel=noreferrer>リンク</a> |
 |  | ヴァナルガンドの兜[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/18652" rel=noreferrer>リンク</a> |
@@ -141,5 +140,5 @@
 |  | イルシオンチップβ-II[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/32210" rel=noreferrer>リンク</a> |
 |  | 天邪鬼の鬼面[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/28565" rel=noreferrer>リンク</a> |
 | その他 | Blacksmith Blessing | 3.3% | <a href="https://www.divine-pride.net/database/item/6635" rel=noreferrer>リンク</a> |
-|  | Etel Dust | 6.5% | <a href="https://www.divine-pride.net/database/item/1000322" rel=noreferrer>リンク</a> |
+|  | Etel Dust | 6.6% | <a href="https://www.divine-pride.net/database/item/1000322" rel=noreferrer>リンク</a> |
 
