@@ -5,6 +5,7 @@
 | 上段 | お座り教皇(私服)[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/19172" rel=noreferrer>リンク</a> |
 |  | ぴかぴかニャンニャンクラウン[0] | 0.7% | <a href="https://www.divine-pride.net/database/item/400060" rel=noreferrer>リンク</a> |
 |  | オウルヴァイカウントのシルクハット[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/5943" rel=noreferrer>リンク</a> |
+|  | ガーデンオブエデン[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/19272" rel=noreferrer>リンク</a> |
 |  | クイーン・アンズ・リベンジ[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/5969" rel=noreferrer>リンク</a> |
 |  | グレータードラクルホーン[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/19311" rel=noreferrer>リンク</a> |
 |  | セリーヌのリボン[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/18849" rel=noreferrer>リンク</a> |
@@ -51,8 +52,7 @@
 |  | 白の騎士団の猫じゃらし[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/550017" rel=noreferrer>リンク</a> |
 |  | 神喰らいの龍槍[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/32007" rel=noreferrer>リンク</a> |
 |  | 精巧な猫じゃらしの模型[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/26136" rel=noreferrer>リンク</a> |
-| 両手武器 | 天蝎宮のカタール[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/28047" rel=noreferrer>リンク</a> |
-|  | 風魔手裏剣・花吹雪[3] | 0.7% | <a href="https://www.divine-pride.net/database/item/13340" rel=noreferrer>リンク</a> |
+| 両手武器 | 風魔手裏剣・花吹雪[3] | 0.7% | <a href="https://www.divine-pride.net/database/item/13340" rel=noreferrer>リンク</a> |
 | 盾 | イルシオンシールドI[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/460004" rel=noreferrer>リンク</a> |
 |  | エクセリオンシールド[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/28941" rel=noreferrer>リンク</a> |
 |  | ハルワタート[0] | 0.7% | <a href="https://www.divine-pride.net/database/item/28962" rel=noreferrer>リンク</a> |
@@ -114,6 +114,7 @@
 |  | メギンギョルド[0] | 0.7% | <a href="https://www.divine-pride.net/database/item/2629" rel=noreferrer>リンク</a> |
 |  | メタルピック[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/490141" rel=noreferrer>リンク</a> |
 |  | リングオブケリュネイア[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/490145" rel=noreferrer>リンク</a> |
+|  | リングオブジュピター[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/32258" rel=noreferrer>リンク</a> |
 |  | リングオブパズズ[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/490098" rel=noreferrer>リンク</a> |
 |  | リングオブヴィーナス[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/490068" rel=noreferrer>リンク</a> |
 |  | 反逆者のスカーフ[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/28484" rel=noreferrer>リンク</a> |
@@ -140,5 +141,5 @@
 |  | イルシオンチップβ-II[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/32210" rel=noreferrer>リンク</a> |
 |  | 天邪鬼の鬼面[1] | 0.7% | <a href="https://www.divine-pride.net/database/item/28565" rel=noreferrer>リンク</a> |
 | その他 | Blacksmith Blessing | 3.3% | <a href="https://www.divine-pride.net/database/item/6635" rel=noreferrer>リンク</a> |
-|  | Etel Dust | 6.6% | <a href="https://www.divine-pride.net/database/item/1000322" rel=noreferrer>リンク</a> |
+|  | Etel Dust | 6.5% | <a href="https://www.divine-pride.net/database/item/1000322" rel=noreferrer>リンク</a> |
 
