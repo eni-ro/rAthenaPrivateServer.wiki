@@ -129,8 +129,26 @@ dataフォルダの中にカード巨大化、ベネットの蝉静音化パッ�
 
 ---
 # 5. アイテム関連仕様
-[装備ボックスから出現するアイテム一覧](./item_group_list)  
-[エンチャントできるアイテム一覧](./enchant_list)
+* [装備ボックスから出現するアイテム一覧](./item_group_list)  
+* エンチャントできるアイテム一覧
+  * [武器(両手)](enchant_list_Both_Hand.md)
+  * [武器/右手](enchant_list_Right_Hand.md)
+  * [兜(上段)](enchant_list_Head_Top.md)
+  * [兜(下段)](enchant_list_Head_Low.md)
+  * [兜(中段)](enchant_list_Head_Mid.md)
+  * [盾/左手](enchant_list_Left_Hand.md)
+  * [鎧](enchant_list_Armor.md)
+  * [肩にかける物](enchant_list_Garment.md)
+  * [靴](enchant_list_Shoes.md)
+  * [アクセサリー(左右)](enchant_list_Both_Accessory.md)
+  * [アクセサリー(右)](enchant_list_Accessory_R.md)
+  * [アクセサリー(左)](enchant_list_Accessory_L.md)
+  * [シャドウ武器](enchant_list_Shadow_Weapon.md)
+  * [シャドウ盾](enchant_list_Shadow_Shield.md)
+  * [シャドウ鎧](enchant_list_Shadow_Armor.md)
+  * [シャドウ靴](enchant_list_Shadow_Shoes.md)
+  * [シャドウアクセサリー(右)](enchant_list_Shadow_Accessory_R.md)
+  * [シャドウアクセサリー(左)](enchant_list_Shadow_Accessory_L.md)
 
 
 #### 5.1. 消耗品

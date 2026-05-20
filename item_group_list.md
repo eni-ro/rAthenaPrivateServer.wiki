@@ -442,6 +442,7 @@
 | アクセ | [エスタブリッシュ [1]](https://www.divine-pride.net/database/item/490396) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [ドロップオブセブンカラーズ [1]](https://www.divine-pride.net/database/item/490679) |
+| アクセ | [朱のリボンチャーム [1]](https://www.divine-pride.net/database/item/490902) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
 | アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
