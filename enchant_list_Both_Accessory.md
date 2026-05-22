@@ -54,6 +54,70 @@
 * [ポルックスリング](#ポルックスリング)
 * [プロキオンリング](#プロキオンリング)
 * [朱のリボンチャーム [1]](#朱のリボンチャーム-1)
+* [アーヌルス イラ [1]](#アーヌルス-イラ-1)
+* [アクセラレータチップ [1]](#アクセラレータチップ-1)
+* [アルクイエンのネックレス [1]](#アルクイエンのネックレス-1)
+* [インペリアルグローブ [1]](#インペリアルグローブ-1)
+* [インペリアルリング [1]](#インペリアルリング-1)
+* [ウェルスコア [1]](#ウェルスコア-1)
+* [エーギルリング [1]](#エーギルリング-1)
+* [エメラルドイヤリング [1]](#エメラルドイヤリング-1)
+* [エメラルドリング [1]](#エメラルドリング-1)
+* [おもちゃの指輪 [1]](#おもちゃの指輪-1)
+* [ゲフェニア 氷の魔道具 [1]](#ゲフェニア-氷の魔道具-1)
+* [ケミカルグローブ [1]](#ケミカルグローブ-1)
+* [ケラウノス [1]](#ケラウノス-1)
+* [サファイアリスト [1]](#サファイアリスト-1)
+* [シールドリング [1]](#シールドリング-1)
+* [ジャスパーリング [1]](#ジャスパーリング-1)
+* [シャドウリング [1]](#シャドウリング-1)
+* [スカルリング [1]](#スカルリング-1)
+* [セーフリームニルの手袋 [1]](#セーフリームニルの手袋-1)
+* [セリーヌのブローチ [1]](#セリーヌのブローチ-1)
+* [ダークリング [1]](#ダークリング-1)
+* [パワードチップ [1]](#パワードチップ-1)
+* [フェアリーフのギリ粉 [1]](#フェアリーフのギリ粉-1)
+* [フローズヴィトニルの鎖 [1]](#フローズヴィトニルの鎖-1)
+* [ペタルの尻尾 [1]](#ペタルの尻尾-1)
+* [マジカルリング [1]](#マジカルリング-1)
+* [マタギの剣鉈 [1]](#マタギの剣鉈-1)
+* [リングオブヴィーナス [1]](#リングオブヴィーナス-1)
+* [リングオブパズズ [1]](#リングオブパズズ-1)
+* [悪鬼羅刹の指輪 [1]](#悪鬼羅刹の指輪-1)
+* [英雄の指輪](#英雄の指輪)
+* [拳闘士のグローブ [1]](#拳闘士のグローブ-1)
+* [時魔術師の指輪 [1]](#時魔術師の指輪-1)
+* [上忍の腰帯 [1]](#上忍の腰帯-1)
+* [審判の天秤 [1]](#審判の天秤-1)
+* [森羅万象の指輪 [1]](#森羅万象の指輪-1)
+* [精神拡張リング [1]](#精神拡張リング-1)
+* [精霊王の指輪 [1]](#精霊王の指輪-1)
+* [戦乙女の雫 [1]](#戦乙女の雫-1)
+* [蒼き夜光石 [1]](#蒼き夜光石-1)
+* [太極の護符 [1]](#太極の護符-1)
+* [大神官の手袋 [1]](#大神官の手袋-1)
+* [辰戌の腕輪 [1]](#辰戌の腕輪-1)
+* [鍛冶師の手甲 [1]](#鍛冶師の手甲-1)
+* [知覚増幅リング [1]](#知覚増幅リング-1)
+* [長司祭の指輪 [1]](#長司祭の指輪-1)
+* [追撃者のリング [1]](#追撃者のリング-1)
+* [盗賊のすすめ 第一巻 [1]](#盗賊のすすめ-第一巻-1)
+* [盗賊のすすめ 第二巻 [1]](#盗賊のすすめ-第二巻-1)
+* [破戒僧の数珠 [1]](#破戒僧の数珠-1)
+* [反逆者のスカーフ [1]](#反逆者のスカーフ-1)
+* [不死の軍団認識票 [1]](#不死の軍団認識票-1)
+* [魔術師のグローブ [1]](#魔術師のグローブ-1)
+* [魔神の指輪 [1]](#魔神の指輪-1)
+* [無双の指輪 [1]](#無双の指輪-1)
+* [勇者のブローチ [1]](#勇者のブローチ-1)
+* [螺旋風魔の宝珠 [1]](#螺旋風魔の宝珠-1)
+* [崇拝の指輪 [1]](#崇拝の指輪-1)
+* [メタルピック [1]](#メタルピック-1)
+* [パラケルススグローブ [1]](#パラケルススグローブ-1)
+* [リングオブケリュネイア [1]](#リングオブケリュネイア-1)
+* [きらきらニャンニャンチョーカー [1]](#きらきらニャンニャンチョーカー-1)
+* [ミリタリーグローブ [1]](#ミリタリーグローブ-1)
+* [トラベラーリング [1]](#トラベラーリング-1)
 
 ---
 
@@ -1866,6 +1930,2374 @@
 | エンチャント候補 (選択可能) |
 | :--- |
 | Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>暴走した魔力<br>真理の解放 |
+
+---
+
+### [アーヌルス イラ [1]](https://www.divine-pride.net/database/item/490110)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [アクセラレータチップ [1]](https://www.divine-pride.net/database/item/32203)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [アルクイエンのネックレス [1]](https://www.divine-pride.net/database/item/28429)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [インペリアルグローブ [1]](https://www.divine-pride.net/database/item/28551)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [インペリアルリング [1]](https://www.divine-pride.net/database/item/28372)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ウェルスコア [1]](https://www.divine-pride.net/database/item/28575)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [エーギルリング [1]](https://www.divine-pride.net/database/item/28520)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [エメラルドイヤリング [1]](https://www.divine-pride.net/database/item/28411)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [エメラルドリング [1]](https://www.divine-pride.net/database/item/28573)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [おもちゃの指輪 [1]](https://www.divine-pride.net/database/item/28596)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ゲフェニア 氷の魔道具 [1]](https://www.divine-pride.net/database/item/490029)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ケミカルグローブ [1]](https://www.divine-pride.net/database/item/28533)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ケラウノス [1]](https://www.divine-pride.net/database/item/28503)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [サファイアリスト [1]](https://www.divine-pride.net/database/item/28410)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [シールドリング [1]](https://www.divine-pride.net/database/item/32263)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ジャスパーリング [1]](https://www.divine-pride.net/database/item/490113)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [シャドウリング [1]](https://www.divine-pride.net/database/item/28379)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [スカルリング [1]](https://www.divine-pride.net/database/item/490102)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [セーフリームニルの手袋 [1]](https://www.divine-pride.net/database/item/2984)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [セリーヌのブローチ [1]](https://www.divine-pride.net/database/item/28513)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ダークリング [1]](https://www.divine-pride.net/database/item/490037)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [パワードチップ [1]](https://www.divine-pride.net/database/item/28598)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [フェアリーフのギリ粉 [1]](https://www.divine-pride.net/database/item/28438)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [フローズヴィトニルの鎖 [1]](https://www.divine-pride.net/database/item/32227)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ペタルの尻尾 [1]](https://www.divine-pride.net/database/item/490031)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [マジカルリング [1]](https://www.divine-pride.net/database/item/28377)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [マタギの剣鉈 [1]](https://www.divine-pride.net/database/item/28491)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [リングオブヴィーナス [1]](https://www.divine-pride.net/database/item/490068)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [リングオブパズズ [1]](https://www.divine-pride.net/database/item/490098)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [悪鬼羅刹の指輪 [1]](https://www.divine-pride.net/database/item/490013)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [英雄の指輪](https://www.divine-pride.net/database/item/28561)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [拳闘士のグローブ [1]](https://www.divine-pride.net/database/item/28434)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [時魔術師の指輪 [1]](https://www.divine-pride.net/database/item/28594)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [上忍の腰帯 [1]](https://www.divine-pride.net/database/item/28485)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [審判の天秤 [1]](https://www.divine-pride.net/database/item/490083)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [森羅万象の指輪 [1]](https://www.divine-pride.net/database/item/490076)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [精神拡張リング [1]](https://www.divine-pride.net/database/item/490079)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [精霊王の指輪 [1]](https://www.divine-pride.net/database/item/28394)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [戦乙女の雫 [1]](https://www.divine-pride.net/database/item/28564)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [蒼き夜光石 [1]](https://www.divine-pride.net/database/item/28433)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [太極の護符 [1]](https://www.divine-pride.net/database/item/28560)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [大神官の手袋 [1]](https://www.divine-pride.net/database/item/28437)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [辰戌の腕輪 [1]](https://www.divine-pride.net/database/item/490130)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [鍛冶師の手甲 [1]](https://www.divine-pride.net/database/item/28531)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [知覚増幅リング [1]](https://www.divine-pride.net/database/item/490038)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [長司祭の指輪 [1]](https://www.divine-pride.net/database/item/28430)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [追撃者のリング [1]](https://www.divine-pride.net/database/item/490096)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [盗賊のすすめ 第一巻 [1]](https://www.divine-pride.net/database/item/28492)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [盗賊のすすめ 第二巻 [1]](https://www.divine-pride.net/database/item/32265)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [破戒僧の数珠 [1]](https://www.divine-pride.net/database/item/28386)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [反逆者のスカーフ [1]](https://www.divine-pride.net/database/item/28484)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [不死の軍団認識票 [1]](https://www.divine-pride.net/database/item/32204)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [魔術師のグローブ [1]](https://www.divine-pride.net/database/item/28507)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [魔神の指輪 [1]](https://www.divine-pride.net/database/item/28505)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [無双の指輪 [1]](https://www.divine-pride.net/database/item/32234)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [勇者のブローチ [1]](https://www.divine-pride.net/database/item/32222)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [螺旋風魔の宝珠 [1]](https://www.divine-pride.net/database/item/32262)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [崇拝の指輪 [1]](https://www.divine-pride.net/database/item/490118)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [メタルピック [1]](https://www.divine-pride.net/database/item/490141)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [パラケルススグローブ [1]](https://www.divine-pride.net/database/item/490146)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [リングオブケリュネイア [1]](https://www.divine-pride.net/database/item/490145)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [きらきらニャンニャンチョーカー [1]](https://www.divine-pride.net/database/item/490149)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [ミリタリーグローブ [1]](https://www.divine-pride.net/database/item/490183)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
+
+---
+
+### [トラベラーリング [1]](https://www.divine-pride.net/database/item/490193)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
 
 ---
 

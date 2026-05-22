@@ -27,6 +27,7 @@
 
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
+| 両手武器 | [イリュージョン死の引導者 [2]](https://www.divine-pride.net/database/item/600011) |
 | 両手武器 | [ガーディアンナイツクレイモア [2]](https://www.divine-pride.net/database/item/21055) |
 | 両手武器 | [セレスティアルツーハンドアックス [0]](https://www.divine-pride.net/database/item/620052) |
 | 両手武器 | [セレスティアルツーハンドソード [0]](https://www.divine-pride.net/database/item/600073) |
@@ -65,6 +66,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -129,6 +131,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -191,6 +194,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -252,6 +256,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -311,6 +316,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -369,6 +375,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -430,6 +437,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -493,6 +501,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -556,6 +565,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -586,6 +596,7 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
+| 武器右手 | [ウェルキエルクロー [1]](https://www.divine-pride.net/database/item/560035) |
 | 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナックル [0]](https://www.divine-pride.net/database/item/560076) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
@@ -618,6 +629,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -674,9 +686,11 @@
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 鎧 | [ドレイクコート [1]](https://www.divine-pride.net/database/item/15209) |
 | 鎧 | [リュカントロポス [1]](https://www.divine-pride.net/database/item/450379) |
+| 鎧 | [リュカントロポス [1]](https://www.divine-pride.net/database/item/450379) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -739,6 +753,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -793,6 +808,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -824,6 +840,7 @@
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 武器右手 | [六韜三略 [1]](https://www.divine-pride.net/database/item/540018) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
+| 兜(上段) | [懐郷のサクラ [1]](https://www.divine-pride.net/database/item/400194) |
 | 兜(中段) | [ウィズダムコアヘッドフォン [1]](https://www.divine-pride.net/database/item/410302) |
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
@@ -846,6 +863,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -904,6 +922,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -963,6 +982,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -992,6 +1012,8 @@
 | :--- | :--- |
 | 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
+| 武器右手 | [覚醒栄光を讃えし王剣 [1]](https://www.divine-pride.net/database/item/510043) |
+| 武器右手 | [覚醒破滅を纏いし業剣 [1]](https://www.divine-pride.net/database/item/510044) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [桜の白魔女帽子 [1]](https://www.divine-pride.net/database/item/400721) |
@@ -1020,6 +1042,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
@@ -1032,6 +1055,7 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [極意皆伝之巻 [1]](https://www.divine-pride.net/database/item/490640) |
 | アクセ | [白狐のお守り [1]](https://www.divine-pride.net/database/item/490691) |
+| アクセ | [螺旋風魔の宝珠 [1]](https://www.divine-pride.net/database/item/32262) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
 | アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
@@ -1084,6 +1108,7 @@
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
 | 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |

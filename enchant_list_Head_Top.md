@@ -42,6 +42,15 @@
 * [鳩のマジックハット [1]](#鳩のマジックハット-1)
 * [青狐耳鈴リボン [1]](#青狐耳鈴リボン-1)
 * [黎明のマジェスティックゴート](#黎明のマジェスティックゴート)
+* [山岳ヘルメット [1]](#山岳ヘルメット-1)
+* [正義の冠 [1]](#正義の冠-1)
+* [ノーザンクロス [1]](#ノーザンクロス-1)
+* [ファフニールヘルム [1]](#ファフニールヘルム-1)
+* [赤い猫耳魔女帽子 [1]](#赤い猫耳魔女帽子-1)
+* [懐郷のサクラ [1]](#懐郷のサクラ-1)
+* [ウルフオフィサーハット [1]](#ウルフオフィサーハット-1)
+* [鬼神の盟友 [1]](#鬼神の盟友-1)
+* [妖魔のささやき [1]](#妖魔のささやき-1)
 
 ---
 
@@ -1420,6 +1429,339 @@
 | エンチャント候補 (選択可能) |
 | :--- |
 | Extra Str<br>Extra Int |
+
+---
+
+### [山岳ヘルメット [1]](https://www.divine-pride.net/database/item/15891)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [正義の冠 [1]](https://www.divine-pride.net/database/item/15892)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [ノーザンクロス [1]](https://www.divine-pride.net/database/item/15906)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [ファフニールヘルム [1]](https://www.divine-pride.net/database/item/400177)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [赤い猫耳魔女帽子 [1]](https://www.divine-pride.net/database/item/400187)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [懐郷のサクラ [1]](https://www.divine-pride.net/database/item/400194)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [ウルフオフィサーハット [1]](https://www.divine-pride.net/database/item/400203)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [鬼神の盟友 [1]](https://www.divine-pride.net/database/item/400307)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
+
+---
+
+### [妖魔のささやき [1]](https://www.divine-pride.net/database/item/400396)
+
+**エンチャントグループ**: スペシャル(ボブ)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視 | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP5<br>完全回避 + 5<br>固定詠唱時間 - 50%<br>詠唱妨害不可<br>Def50%無視<br>Mdef50%無視<br>プレイヤー耐性13 | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 古いカード帖 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 5<br>Str + 6<br>Str + 7<br>Agi + 5<br>Agi + 6<br>Agi + 7<br>Vit + 5<br>Vit + 6<br>Vit + 7<br>Int + 5<br>Int + 6<br>Int + 7<br>Dex + 5<br>Dex + 6<br>Dex + 7<br>Luk + 5<br>Luk + 6<br>Luk + 7<br>MaxHP + 15%<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>暴走した魔力<br>大鷲の眼光<br>覇王 | 100.00% | 0.00% |
 
 ---
 

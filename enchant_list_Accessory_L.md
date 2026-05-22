@@ -15,6 +15,7 @@
 * [カルニウムイヤリング](#カルニウムイヤリング)
 * [覚醒創星石のアミュレット](#覚醒創星石のアミュレット)
 * [覚醒創星石のアミュレット [1]](#覚醒創星石のアミュレット-1)
+* [天邪鬼の鬼面 [1]](#天邪鬼の鬼面-1)
 
 ---
 
@@ -434,6 +435,43 @@
 | エンチャント候補 (選択可能) |
 | :--- |
 | アルカナ<br>シンソウの王<br>極限の魔力<br>覇王<br>暴走した魔力<br>大鷲の眼光<br>豪傑<br>真理の解放<br>魔弓の弦音 |
+
+---
+
+### [天邪鬼の鬼面 [1]](https://www.divine-pride.net/database/item/28565)
+
+**エンチャントグループ**: スペシャル(ハル)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>MaxHP + 15% |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>プレイヤー耐性3 |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: バルミールチケット x100
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>大鷲の眼光<br>熊の力<br>鋼鎧<br>光速<br>暴走した魔力<br>治癒1 |
 
 ---
 
