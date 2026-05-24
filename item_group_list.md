@@ -32,7 +32,6 @@
 | 両手武器 | [セレスティアルツーハンドアックス [0]](https://www.divine-pride.net/database/item/620052) |
 | 両手武器 | [セレスティアルツーハンドソード [0]](https://www.divine-pride.net/database/item/600073) |
 | 両手武器 | [セレスティアルランス [0]](https://www.divine-pride.net/database/item/630056) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルスピア [0]](https://www.divine-pride.net/database/item/530070) |
 | 武器右手 | [セレスティアルソード [0]](https://www.divine-pride.net/database/item/500115) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
@@ -47,12 +46,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [ドラコ・エクエス [0]](https://www.divine-pride.net/database/item/460140) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
@@ -74,7 +73,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [リヴァイアサンオーブ [1]](https://www.divine-pride.net/database/item/490678) |
@@ -98,7 +96,6 @@
 | 両手武器 | [セレスティアルツーハンドソード [0]](https://www.divine-pride.net/database/item/600073) |
 | 両手武器 | [セレスティアルランス [0]](https://www.divine-pride.net/database/item/630056) |
 | 武器右手 | [ガーディアンナイツスピア [2]](https://www.divine-pride.net/database/item/32027) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルスピア [0]](https://www.divine-pride.net/database/item/530070) |
 | 武器右手 | [セレスティアルソード [0]](https://www.divine-pride.net/database/item/500115) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
@@ -113,13 +110,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [インペリアルガーディアン [0]](https://www.divine-pride.net/database/item/420540) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -161,7 +158,6 @@
 | :--- | :--- |
 | 両手武器 | [セレスティアルツーハンドアックス [0]](https://www.divine-pride.net/database/item/620052) |
 | 武器右手 | [ガーディアンナイツアックス [2]](https://www.divine-pride.net/database/item/1336) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルソード [0]](https://www.divine-pride.net/database/item/500115) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
@@ -174,13 +170,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [オープンエアヘッドフォン(赤) [0]](https://www.divine-pride.net/database/item/420541) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [ポポリンシャボンパイプ [0]](https://www.divine-pride.net/database/item/420621) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
@@ -202,7 +198,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [エレクトロンブースター [1]](https://www.divine-pride.net/database/item/490524) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
@@ -225,7 +220,6 @@
 | :--- | :--- |
 | 両手武器 | [セレスティアルツーハンドアックス [0]](https://www.divine-pride.net/database/item/620052) |
 | 武器右手 | [ガーディアンアルケミックスタッフ [2]](https://www.divine-pride.net/database/item/32403) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルソード [0]](https://www.divine-pride.net/database/item/500115) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
@@ -239,12 +233,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -287,7 +281,6 @@
 | :--- | :--- |
 | 両手武器 | [セレスティアルカタール [0]](https://www.divine-pride.net/database/item/610081) |
 | 両手武器 | [ロイヤルカタール [2]](https://www.divine-pride.net/database/item/28046) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [シックピオニー [1]](https://www.divine-pride.net/database/item/400437) |
@@ -298,13 +291,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [エレメス=ガイルのスカーフ(白) [0]](https://www.divine-pride.net/database/item/420567) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -324,7 +317,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [シャドウリチュアル [1]](https://www.divine-pride.net/database/item/490762) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
@@ -346,7 +338,6 @@
 | :--- | :--- |
 | 両手武器 | [セレスティアルボウ [0]](https://www.divine-pride.net/database/item/700115) |
 | 両手武器 | [トライアングルディザスター [1]](https://www.divine-pride.net/database/item/700069) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [ロイヤルマジシャンダガー [2]](https://www.divine-pride.net/database/item/28776) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
@@ -359,12 +350,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -404,7 +395,6 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
 | 武器右手 | [ロイヤルマジシャンワンド [2]](https://www.divine-pride.net/database/item/26166) |
@@ -418,12 +408,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 兜(下段) | [朱のリアリボン [0]](https://www.divine-pride.net/database/item/420522) |
@@ -468,7 +458,6 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルブック [0]](https://www.divine-pride.net/database/item/540103) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
@@ -483,12 +472,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [ブックオブエレメンタラー [0]](https://www.divine-pride.net/database/item/420732) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
@@ -530,7 +519,6 @@
 
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナックル [0]](https://www.divine-pride.net/database/item/560076) |
 | 武器右手 | [セレスティアルブック [0]](https://www.divine-pride.net/database/item/540103) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
@@ -545,13 +533,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [戦乙女の羽耳 [1]](https://www.divine-pride.net/database/item/400114) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 兜(下段) | [天使のバレッタ [0]](https://www.divine-pride.net/database/item/420695) |
@@ -597,7 +585,6 @@
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
 | 武器右手 | [ウェルキエルクロー [1]](https://www.divine-pride.net/database/item/560035) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナックル [0]](https://www.divine-pride.net/database/item/560076) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
@@ -610,13 +597,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [怨霊怪異の耳 [1]](https://www.divine-pride.net/database/item/410125) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 兜(下段) | [心頭滅却マフラー(青) [0]](https://www.divine-pride.net/database/item/420620) |
@@ -637,7 +624,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [火の聖霊石 [1]](https://www.divine-pride.net/database/item/490855) |
@@ -659,7 +645,6 @@
 | :--- | :--- |
 | 両手武器 | [ガーディアンナイツアーチャーボウ [2]](https://www.divine-pride.net/database/item/18198) |
 | 両手武器 | [セレスティアルボウ [0]](https://www.divine-pride.net/database/item/700115) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [アルタイルハット [1]](https://www.divine-pride.net/database/item/400506) |
@@ -670,7 +655,6 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [レインボースター [1]](https://www.divine-pride.net/database/item/410009) |
@@ -678,6 +662,7 @@
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [エクリプスマフラー [0]](https://www.divine-pride.net/database/item/420502) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -698,7 +683,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [リングオブアルテミス [1]](https://www.divine-pride.net/database/item/490471) |
@@ -719,7 +703,6 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 両手武器 | [セレスティアルボウ [0]](https://www.divine-pride.net/database/item/700115) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルウィップ [0]](https://www.divine-pride.net/database/item/580082) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルバイオリン [0]](https://www.divine-pride.net/database/item/570082) |
@@ -734,7 +717,6 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
@@ -742,6 +724,7 @@
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [おしゃべりオカメインコ [0]](https://www.divine-pride.net/database/item/420733) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -781,7 +764,6 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
@@ -791,12 +773,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -835,7 +817,6 @@
 
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルブック [0]](https://www.divine-pride.net/database/item/540103) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 武器右手 | [六韜三略 [1]](https://www.divine-pride.net/database/item/540018) |
@@ -846,13 +827,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [太極の耳飾り(黄) [1]](https://www.divine-pride.net/database/item/410058) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -871,7 +852,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [ポルックスリング [0]](https://www.divine-pride.net/database/item/32293) |
@@ -893,7 +873,6 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
@@ -904,13 +883,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [丹色のリボン [1]](https://www.divine-pride.net/database/item/410097) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 鎧 | [アビスセイバーガーブ [1]](https://www.divine-pride.net/database/item/450461) |
@@ -954,7 +933,6 @@
 | 両手武器 | [セレスティアルガトリングガン [0]](https://www.divine-pride.net/database/item/830045) |
 | 両手武器 | [セレスティアルライフル [0]](https://www.divine-pride.net/database/item/810047) |
 | 武器右手 | [アンティークガトリングガン [1]](https://www.divine-pride.net/database/item/830005) |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [スチームローラー [1]](https://www.divine-pride.net/database/item/400601) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
@@ -964,13 +942,13 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [反逆の懐中時計 [1]](https://www.divine-pride.net/database/item/410186) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 兜(下段) | [名誉ある夜警のマント [0]](https://www.divine-pride.net/database/item/420568) |
@@ -990,7 +968,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [決闘者のゴールドコイン [1]](https://www.divine-pride.net/database/item/490523) |
@@ -1010,7 +987,6 @@
 
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [覚醒栄光を讃えし王剣 [1]](https://www.divine-pride.net/database/item/510043) |
 | 武器右手 | [覚醒破滅を纏いし業剣 [1]](https://www.divine-pride.net/database/item/510044) |
@@ -1023,12 +999,12 @@
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
-| 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
 | 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [ルインテンペスト [0]](https://www.divine-pride.net/database/item/420746) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
@@ -1072,7 +1048,6 @@
 
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
-| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
 | 武器右手 | [セレスティアルフォックステイル [0]](https://www.divine-pride.net/database/item/550173) |
 | 武器右手 | [タートルフォックステイル [1]](https://www.divine-pride.net/database/item/550191) |
 | 武器右手 | [ロイヤルフォックステイル [2]](https://www.divine-pride.net/database/item/26172) |
@@ -1094,6 +1069,7 @@
 | 兜(中段) | [浮遊する太極玉 [0]](https://www.divine-pride.net/database/item/19380) |
 | 兜(下段) | [あったかキジトラマフラー [0]](https://www.divine-pride.net/database/item/420591) |
 | 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
 | 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
 | 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
 | 兜(下段) | [甘えた黒猫 [0]](https://www.divine-pride.net/database/item/420526) |
