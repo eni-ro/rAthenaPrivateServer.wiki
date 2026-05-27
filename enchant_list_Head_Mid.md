@@ -30,6 +30,8 @@
 * [怨霊怪異の耳 [1]](#怨霊怪異の耳-1)
 * [反逆の懐中時計 [1]](#反逆の懐中時計-1)
 * [ウィズダムコアヘッドフォン [1]](#ウィズダムコアヘッドフォン-1)
+* [マジックセレスティアルグローブ [1]](#マジックセレスティアルグローブ-1)
+* [マジックセレスティアルグローブ [1]](#マジックセレスティアルグローブ-1-1)
 
 ---
 
@@ -934,6 +936,70 @@
 | エンチャント候補 (選択可能) |
 | :--- |
 | 完全回避 + 3<br>MaxHP + 15%<br>MaxSP + 15%<br>詠唱時間 - 15%<br>スキルディレイ - 15%<br>消費SP - 15%<br>必中攻撃 + 25%<br>詠唱妨害不可 |
+
+---
+
+### [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159)
+
+**エンチャントグループ**: ファロス(ベテラン遺跡細工師)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: 壊れた高純度の魔法石 x10
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| 完全回避 + 3<br>プレイヤー耐性5<br>Def50%無視<br>Mdef50%無視<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: 壊れた高純度の魔法石 x10
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| 聖属性耐性 + 5%<br>念属性耐性 + 5%<br>Def50%無視<br>Mdef50%無視<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk |
+
+---
+
+### [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159)
+
+**エンチャントグループ**: スペシャル(キョウ)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: 時間の破片 x20
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| 完全回避 + 3<br>プレイヤー耐性5<br>Def50%無視<br>Mdef50%無視<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: 時間の破片 x20
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| 聖属性耐性 + 5%<br>念属性耐性 + 5%<br>Def50%無視<br>Mdef50%無視<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: 時間の破片 x20
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| ゾディアック<br>MaxHP + 15%<br>詠唱妨害不可 |
 
 ---
 
