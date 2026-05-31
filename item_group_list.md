@@ -37,7 +37,6 @@
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [ディムグレイシアアックス [1]](https://www.divine-pride.net/database/item/520021) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [ドラゴンサークレット [1]](https://www.divine-pride.net/database/item/400420) |
 | 兜(上段) | [リヴァイアサンヘルム [1]](https://www.divine-pride.net/database/item/400742) |
@@ -82,7 +81,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -102,7 +100,6 @@
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [ディムグレイシアアックス [1]](https://www.divine-pride.net/database/item/520021) |
 | 武器右手 | [輝く白銀の槍 [1]](https://www.divine-pride.net/database/item/530028) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [ウォルフライエ [1]](https://www.divine-pride.net/database/item/400582) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [白きカーリッツバーグ騎士団のヘルム [1]](https://www.divine-pride.net/database/item/400454) |
@@ -126,6 +123,7 @@
 | 鎧 | [セトの恩寵 [1]](https://www.divine-pride.net/database/item/450309) |
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -136,7 +134,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [白きカーリッツバーグ騎士団の籠手 [1]](https://www.divine-pride.net/database/item/490733) |
@@ -163,7 +160,6 @@
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [ディムグレイシアアックス [1]](https://www.divine-pride.net/database/item/520021) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [イエローキティヘッドフォン [1]](https://www.divine-pride.net/database/item/400592) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [マグマイグニスキャップ [1]](https://www.divine-pride.net/database/item/400688) |
@@ -209,7 +205,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -227,7 +222,6 @@
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [ディムグレイシアアックス [1]](https://www.divine-pride.net/database/item/520021) |
 | 武器右手 | [ディムグレイシアソード [1]](https://www.divine-pride.net/database/item/500054) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [ツートンキャップ [1]](https://www.divine-pride.net/database/item/400421) |
 | 兜(上段) | [白い機械植物帽 [1]](https://www.divine-pride.net/database/item/400722) |
@@ -251,6 +245,7 @@
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 鎧 | [プリマヒヤドゥム [1]](https://www.divine-pride.net/database/item/450471) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -261,7 +256,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [ケミカルレジスタントグローブ [1]](https://www.divine-pride.net/database/item/490428) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
@@ -285,7 +279,6 @@
 | 両手武器 | [セレスティアルカタール [0]](https://www.divine-pride.net/database/item/610081) |
 | 両手武器 | [ロイヤルカタール [2]](https://www.divine-pride.net/database/item/28046) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [シックピオニー [1]](https://www.divine-pride.net/database/item/400437) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [百花の愛 [1]](https://www.divine-pride.net/database/item/400711) |
@@ -328,7 +321,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -342,7 +334,6 @@
 | 両手武器 | [トライアングルディザスター [1]](https://www.divine-pride.net/database/item/700069) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [ロイヤルマジシャンダガー [2]](https://www.divine-pride.net/database/item/28776) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [サタニッククラウン [1]](https://www.divine-pride.net/database/item/400649) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [ヤマネコニット帽(白) [1]](https://www.divine-pride.net/database/item/400438) |
@@ -365,6 +356,7 @@
 | 鎧 | [セトの恩寵 [1]](https://www.divine-pride.net/database/item/450309) |
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -375,7 +367,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [イントゥジアビス [1]](https://www.divine-pride.net/database/item/490410) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
@@ -399,7 +390,6 @@
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
 | 武器右手 | [ロイヤルマジシャンワンド [2]](https://www.divine-pride.net/database/item/26166) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 武器右手 | [魔導師の記憶 [1]](https://www.divine-pride.net/database/item/26177) |
 | 兜(上段) | [クロックワイズ [1]](https://www.divine-pride.net/database/item/400408) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
@@ -425,8 +415,8 @@
 | 鎧 | [セトの恩寵 [1]](https://www.divine-pride.net/database/item/450309) |
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
-| 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
@@ -435,7 +425,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [エスタブリッシュ [1]](https://www.divine-pride.net/database/item/490396) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
@@ -448,7 +437,6 @@
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
 | アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
-| アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
 | アクセ左 | [創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490337) |
@@ -463,7 +451,6 @@
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
 | 武器右手 | [トートの書 [1]](https://www.divine-pride.net/database/item/540057) |
 | 武器右手 | [ロイヤルセージブック [2]](https://www.divine-pride.net/database/item/28636) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [ガーデンオブヘヴン [1]](https://www.divine-pride.net/database/item/400645) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [青狐耳鈴リボン [1]](https://www.divine-pride.net/database/item/401122) |
@@ -487,8 +474,8 @@
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 鎧 | [ティルナノーグ [1]](https://www.divine-pride.net/database/item/450411) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
-| 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
@@ -497,7 +484,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [エレメンタルジュエル [1]](https://www.divine-pride.net/database/item/490453) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
@@ -509,7 +495,6 @@
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
 | アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
-| アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
 | アクセ左 | [創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490337) |
@@ -523,7 +508,6 @@
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
 | 武器右手 | [ロイヤルクレリックスタッフ [2]](https://www.divine-pride.net/database/item/26165) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [ストライプリボンハット [1]](https://www.divine-pride.net/database/item/400505) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [リス耳フード帽(アルビノ) [1]](https://www.divine-pride.net/database/item/400416) |
@@ -549,6 +533,7 @@
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 鎧 | [着ぐるみペタル(アルビノ) [1]](https://www.divine-pride.net/database/item/450402) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -559,7 +544,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [ペタルの尻尾(アルビノ) [1]](https://www.divine-pride.net/database/item/490429) |
@@ -587,7 +571,6 @@
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
 | 武器右手 | [ロイヤルナックル [2]](https://www.divine-pride.net/database/item/1870) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [異端審問官のヴェール [1]](https://www.divine-pride.net/database/item/400556) |
 | 兜(中段) | [ウィズダムコアヘッドフォン [1]](https://www.divine-pride.net/database/item/410302) |
@@ -630,7 +613,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -643,7 +625,6 @@
 | 両手武器 | [ガーディアンナイツアーチャーボウ [2]](https://www.divine-pride.net/database/item/18198) |
 | 両手武器 | [セレスティアルボウ [0]](https://www.divine-pride.net/database/item/700115) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [アルタイルハット [1]](https://www.divine-pride.net/database/item/400506) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [天下無敵の紋帽子 [1]](https://www.divine-pride.net/database/item/400453) |
@@ -688,7 +669,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -704,7 +684,6 @@
 | 武器右手 | [セレスティアルバイオリン [0]](https://www.divine-pride.net/database/item/570082) |
 | 武器右手 | [ロイヤルウィップ [2]](https://www.divine-pride.net/database/item/26216) |
 | 武器右手 | [ロイヤルチェロ [2]](https://www.divine-pride.net/database/item/32111) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [情熱あふれるラビットリボン [1]](https://www.divine-pride.net/database/item/400581) |
 | 兜(上段) | [鳩のマジックハット [1]](https://www.divine-pride.net/database/item/401121) |
@@ -729,6 +708,7 @@
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 鎧 | [テオフィルス [1]](https://www.divine-pride.net/database/item/450483) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -739,7 +719,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
@@ -760,7 +739,6 @@
 | :--- | :--- |
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
 | 武器右手 | [セレスティアルメイス [0]](https://www.divine-pride.net/database/item/590097) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [マーリン柄の丸帽子 [1]](https://www.divine-pride.net/database/item/400672) |
 | 兜(中段) | [ウィズダムコアヘッドフォン [1]](https://www.divine-pride.net/database/item/410302) |
@@ -782,6 +760,7 @@
 | 鎧 | [セトの恩寵 [1]](https://www.divine-pride.net/database/item/450309) |
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -792,7 +771,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
@@ -812,7 +790,6 @@
 | 装備部位(タイプ) | アイテム名 |
 | :--- | :--- |
 | 武器右手 | [セレスティアルブック [0]](https://www.divine-pride.net/database/item/540103) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 武器右手 | [六韜三略 [1]](https://www.divine-pride.net/database/item/540018) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [懐郷のサクラ [1]](https://www.divine-pride.net/database/item/400194) |
@@ -855,7 +832,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -868,7 +844,6 @@
 | 両手武器 | [セレスティアルスタッフ [0]](https://www.divine-pride.net/database/item/640063) |
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [セレスティアルワンド [0]](https://www.divine-pride.net/database/item/550172) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [霊道冠 [1]](https://www.divine-pride.net/database/item/400644) |
 | 兜(中段) | [ウィズダムコアヘッドフォン [1]](https://www.divine-pride.net/database/item/410302) |
@@ -891,8 +866,8 @@
 | 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
 | 鎧 | [ブーゲンビリア [1]](https://www.divine-pride.net/database/item/450404) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
-| 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
 | 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
 | 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
@@ -901,7 +876,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [プロキオンリング [0]](https://www.divine-pride.net/database/item/32294) |
@@ -913,7 +887,6 @@
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
 | アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
-| アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
 | アクセ左 | [創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490337) |
@@ -925,7 +898,6 @@
 | 両手武器 | [セレスティアルガトリングガン [0]](https://www.divine-pride.net/database/item/830045) |
 | 両手武器 | [セレスティアルライフル [0]](https://www.divine-pride.net/database/item/810047) |
 | 武器右手 | [アンティークガトリングガン [1]](https://www.divine-pride.net/database/item/830005) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [スチームローラー [1]](https://www.divine-pride.net/database/item/400601) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [機械羽根のブルーヘアバンド [1]](https://www.divine-pride.net/database/item/400766) |
@@ -968,7 +940,6 @@
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
 | アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
-| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
@@ -981,7 +952,6 @@
 | 武器右手 | [セレスティアルナイフ [0]](https://www.divine-pride.net/database/item/510181) |
 | 武器右手 | [覚醒栄光を讃えし王剣 [1]](https://www.divine-pride.net/database/item/510043) |
 | 武器右手 | [覚醒破滅を纏いし業剣 [1]](https://www.divine-pride.net/database/item/510044) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [桜の白魔女帽子 [1]](https://www.divine-pride.net/database/item/400721) |
 | 兜(上段) | [白狐耳の笠 [1]](https://www.divine-pride.net/database/item/400602) |
@@ -1006,6 +976,7 @@
 | 鎧 | [影走白狐の紋服 [1]](https://www.divine-pride.net/database/item/450521) |
 | 鎧 | [桜花白魔の紋服 [1]](https://www.divine-pride.net/database/item/450467) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -1016,7 +987,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [極意皆伝之巻 [1]](https://www.divine-pride.net/database/item/490640) |
@@ -1042,7 +1012,6 @@
 | 武器右手 | [セレスティアルフォックステイル [0]](https://www.divine-pride.net/database/item/550173) |
 | 武器右手 | [タートルフォックステイル [1]](https://www.divine-pride.net/database/item/550191) |
 | 武器右手 | [ロイヤルフォックステイル [2]](https://www.divine-pride.net/database/item/26172) |
-| 武器右手 | [朽ちたガーデンナイフ [1]](https://www.divine-pride.net/database/item/510031) |
 | 武器右手 | [白の騎士団の猫じゃらし [1]](https://www.divine-pride.net/database/item/550017) |
 | 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
 | 兜(上段) | [ぷにぷにあんよのスタンプフード [1]](https://www.divine-pride.net/database/item/400593) |
@@ -1072,6 +1041,7 @@
 | 鎧 | [セレスティアルスーツ [0]](https://www.divine-pride.net/database/item/450463) |
 | 鎧 | [ふかふかフォーンローブ [1]](https://www.divine-pride.net/database/item/450373) |
 | 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
 | 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
 | 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
 | 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
@@ -1082,7 +1052,6 @@
 | 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
 | 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
 | 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
-| 靴 | [闇御津羽神靴 [0]](https://www.divine-pride.net/database/item/22228) |
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [てちてちにゃんこのもこふわソックス [1]](https://www.divine-pride.net/database/item/490655) |
