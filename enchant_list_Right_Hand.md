@@ -149,6 +149,7 @@
 * [覚醒栄光を讃えし王剣 [1]](#覚醒栄光を讃えし王剣-1)
 * [覚醒破滅を纏いし業剣 [1]](#覚醒破滅を纏いし業剣-1)
 * [ウェルキエルクロー [1]](#ウェルキエルクロー-1)
+* [アスタロトアックス [1]](#アスタロトアックス-1)
 * [イリュージョンエレキギター [2]](#イリュージョンエレキギター-2)
 * [イリュージョン電気ウナギ [2]](#イリュージョン電気ウナギ-2)
 * [イリュージョンエクスキャリバー [2]](#イリュージョンエクスキャリバー-2)
@@ -190,8 +191,12 @@
 * [ウィワートゥス・フィデス・フォックステイル [2]](#ウィワートゥス・フィデス・フォックステイル-2)
 * [ウィワートゥス・フィデス・メイス [2]](#ウィワートゥス・フィデス・メイス-2)
 * [アドゥルテル・フィデス・ネイチャーアックス [1]](#アドゥルテル・フィデス・ネイチャーアックス-1)
+* [ウィワートゥス・フィデス・ネイチャーアックス [1]](#ウィワートゥス・フィデス・ネイチャーアックス-1)
 * [ディムグレイシアソード [1]](#ディムグレイシアソード-1)
 * [ディムグレイシアアックス [1]](#ディムグレイシアアックス-1)
+* [セプルクルム・ホノリス・アックス [1]](#セプルクルム・ホノリス・アックス-1)
+* [ポエニテンティア・セキュリス [1]](#ポエニテンティア・セキュリス-1)
+* [ポエニテンティア・セキュリス [1]](#ポエニテンティア・セキュリス-1-1)
 
 ---
 
@@ -5209,7 +5214,7 @@
 
 ### [覚醒栄光を讃えし王剣 [1]](https://www.divine-pride.net/database/item/510043)
 
-**エンチャントグループ**: 深淵の回廊
+**エンチャントグループ**: 深淵の回廊(王墓エリア)
 
 
 #### 第3スロット
@@ -5246,7 +5251,7 @@
 
 ### [覚醒破滅を纏いし業剣 [1]](https://www.divine-pride.net/database/item/510044)
 
-**エンチャントグループ**: 深淵の回廊
+**エンチャントグループ**: 深淵の回廊(王墓エリア)
 
 
 #### 第3スロット
@@ -5283,7 +5288,44 @@
 
 ### [ウェルキエルクロー [1]](https://www.divine-pride.net/database/item/560035)
 
-**エンチャントグループ**: 深淵の回廊
+**エンチャントグループ**: 深淵の回廊(共通エリア)
+
+
+#### 第3スロット
+
+**通常エンチャント**
+
+* 必要素材: 呪詛の魔石 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>火属性付与(武器)<br>水属性付与(武器)<br>風属性付与(武器)<br>地属性付与(武器)<br>聖属性付与(武器)<br>闇属性付与(武器)<br>念属性付与(武器)<br>毒属性付与(武器)<br>極限の魔力<br>アルカナ | 100.00% | 0.00% |
+
+#### 第2スロット
+
+**通常エンチャント**
+
+* 必要素材: 呪詛の魔石 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>潜在解放(アークメイジI)<br>潜在解放(インクイジターI)<br>潜在解放(インペリアルガードI)<br>潜在解放(ウィンドホークI)<br>潜在解放(エレメンタルマスターI)<br>潜在解放(カーディナルI)<br>潜在解放(シャドウクロスI)<br>潜在解放(ドラゴンナイトI)<br>潜在解放(トルバドゥールI)<br>潜在解放(トルヴェールI)<br>潜在解放(バイオロI)<br>潜在解放(マイスターI)<br>潜在解放(スピリットハンドラーI)<br>潜在解放(ソウルアセティックI)<br>潜在解放(ナイトウォッチI)<br>潜在解放(ハイパーノービスI)<br>潜在解放(蜃気楼&不知火I)<br>潜在解放(天帝I)<br>潜在解放(アビスチェイサーVIII)<br>潜在解放(インクイジターV)<br>潜在解放(インペリアルガードVII)<br>潜在解放(スピリットハンドラーVIII)<br>潜在解放(ソウルアセティックVI)<br>潜在解放(ドラゴンナイトVI)<br>潜在解放(トルバドゥール&トルヴェールIV)<br>潜在解放(バイオロVI)<br>潜在解放(ハイパーノービスVIII)<br>潜在解放(マイスターVII)<br>潜在解放(蜃気楼&不知火V)<br>潜在解放(天帝V)<br>潜在解放(アリテアI)<br>潜在解放(アリテアVI)<br>潜在解放(アリテアXI) | 100.00% | 0.00% |
+
+#### 第1スロット
+
+**通常エンチャント**
+
+* 必要素材: 呪詛の魔石 x1
+
+| エンチャント内容 | 成功率 | 破壊率 |
+| :--- | :--- | :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>覇王<br>暴走した魔力<br>大鷲の眼光<br>豪傑<br>真理の解放 | 100.00% | 0.00% |
+
+---
+
+### [アスタロトアックス [1]](https://www.divine-pride.net/database/item/520057)
+
+**エンチャントグループ**: 深淵の回廊(共通エリア)
 
 
 #### 第3スロット
@@ -6765,6 +6807,43 @@
 
 ---
 
+### [ウィワートゥス・フィデス・ネイチャーアックス [1]](https://www.divine-pride.net/database/item/520050)
+
+**エンチャントグループ**: フィデス
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: アメジストの欠片 x1
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>火属性付与(武器)<br>水属性付与(武器)<br>風属性付与(武器)<br>地属性付与(武器)<br>聖属性付与(武器)<br>闇属性付与(武器)<br>念属性付与(武器)<br>毒属性付与(武器)<br>豊穣の女神 |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: アメジストの欠片 x1
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>潜在解放(アークメイジI)<br>潜在解放(アビスチェイサーI)<br>潜在解放(インクイジターI)<br>潜在解放(インペリアルガードI)<br>潜在解放(ウィンドホークI)<br>潜在解放(エレメンタルマスターI)<br>潜在解放(カーディナルI)<br>潜在解放(シャドウクロスI)<br>潜在解放(ドラゴンナイトI)<br>潜在解放(トルバドゥールI)<br>潜在解放(トルヴェールI)<br>潜在解放(バイオロI)<br>潜在解放(マイスターI)<br>潜在解放(スピリットハンドラーI)<br>潜在解放(ソウルアセティックI)<br>潜在解放(ナイトウォッチI)<br>潜在解放(ハイパーノービスI)<br>潜在解放(蜃気楼&不知火I)<br>潜在解放(天帝I)<br>潜在解放(アリテアVI) |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: アメジストの欠片 x1
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>覇王<br>暴走した魔力<br>大鷲の眼光<br>豪傑<br>真理の解放 |
+
+---
+
 ### [ディムグレイシアソード [1]](https://www.divine-pride.net/database/item/500054)
 
 **エンチャントグループ**: ディムグレイシア武器
@@ -6836,6 +6915,97 @@
 | エンチャント候補 (選択可能) |
 | :--- |
 | Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>覇王<br>暴走した魔力<br>大鷲の眼光<br>豪傑<br>真理の解放 |
+
+---
+
+### [セプルクルム・ホノリス・アックス [1]](https://www.divine-pride.net/database/item/520056)
+
+**エンチャントグループ**: セプルクルム・ホノリス
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: 思念体のエッセンス x10
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>火属性付与(武器)<br>水属性付与(武器)<br>風属性付与(武器)<br>地属性付与(武器)<br>聖属性付与(武器)<br>闇属性付与(武器)<br>念属性付与(武器)<br>毒属性付与(武器)<br>殺意の怨念<br>潜在解放(ドラゴンナイトI)<br>潜在解放(インペリアルガードI)<br>潜在解放(アークメイジXVI)<br>潜在解放(エレメンタルマスターI)<br>潜在解放(ウィンドホークXVII)<br>潜在解放(トルバドゥール&トルヴェールIV)<br>潜在解放(マイスターI)<br>潜在解放(バイオロXVII)<br>潜在解放(シャドウクロスIX)<br>潜在解放(アビスチェイサーXVI)<br>潜在解放(カーディナルXVII)<br>潜在解放(インクイジターI)<br>潜在解放(天帝I)<br>潜在解放(ソウルアセティックXIV)<br>潜在解放(蜃気楼&不知火XV)<br>潜在解放(ナイトウォッチXV)<br>潜在解放(ハイパーノービスXVIII)<br>潜在解放(スピリットハンドラーI)<br>潜在解放(アリテアXIII) |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: 思念体のエッセンス x10
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>潜在解放(ドラゴンナイトXVI)<br>潜在解放(インペリアルガードXV)<br>潜在解放(アークメイジXVII)<br>潜在解放(エレメンタルマスターXIV)<br>潜在解放(ウィンドホークXVI)<br>潜在解放(トルバドゥール&トルヴェールXII)<br>潜在解放(マイスターXV)<br>潜在解放(バイオロXVI)<br>潜在解放(シャドウクロスXIV)<br>潜在解放(アビスチェイサーXV)<br>潜在解放(カーディナルXVI)<br>潜在解放(インクイジターXIII)<br>潜在解放(天帝XII)<br>潜在解放(ソウルアセティックI)<br>潜在解放(蜃気楼&不知火XIV)<br>潜在解放(ナイトウォッチXIV)<br>潜在解放(ハイパーノービスXVII)<br>潜在解放(スピリットハンドラーXVII)<br>潜在解放(アリテアXI) |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: 思念体のエッセンス x10
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>覇王<br>暴走した魔力<br>大鷲の眼光<br>豪傑<br>真理の解放 |
+
+---
+
+### [ポエニテンティア・セキュリス [1]](https://www.divine-pride.net/database/item/520048)
+
+**エンチャントグループ**: ポエニ
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: ミネアス x1
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>火属性付与(武器)<br>水属性付与(武器)<br>風属性付与(武器)<br>地属性付与(武器)<br>聖属性付与(武器)<br>闇属性付与(武器)<br>念属性付与(武器)<br>毒属性付与(武器)<br>英雄の凱歌 |
+
+#### 第2スロット
+
+**確定エンチャント**
+
+* 必要素材: ミネアス x1
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>潜在解放(アークメイジVI)<br>潜在解放(アビスチェイサーVIII)<br>潜在解放(インクイジターV)<br>潜在解放(インペリアルガードVII)<br>潜在解放(ウィンドホークVII)<br>潜在解放(エレメンタルマスターVII)<br>潜在解放(カーディナルVIII)<br>潜在解放(シャドウクロスVIII)<br>潜在解放(スピリットハンドラーVIII)<br>潜在解放(ソウルアセティックVI)<br>潜在解放(ドラゴンナイトVI)<br>潜在解放(トルバドゥール&トルヴェールIV)<br>潜在解放(ナイトウォッチV)<br>潜在解放(バイオロVI)<br>潜在解放(ハイパーノービスVIII)<br>潜在解放(マイスターVII)<br>潜在解放(蜃気楼&不知火V)<br>潜在解放(天帝V)<br>潜在解放(アリテアI) |
+
+#### 第1スロット
+
+**確定エンチャント**
+
+* 必要素材: ミネアス x1
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Int<br>Special Dex<br>Special Agi<br>Special Vit<br>Special Luk<br>Extra Str<br>Extra Agi<br>Extra Vit<br>Extra Int<br>Extra Dex<br>Extra Luk<br>覇王<br>暴走した魔力<br>大鷲の眼光<br>豪傑<br>真理の解放 |
+
+---
+
+### [ポエニテンティア・セキュリス [1]](https://www.divine-pride.net/database/item/520048)
+
+**エンチャントグループ**: ポエニ(4スロ特殊)
+
+
+#### 第3スロット
+
+**確定エンチャント**
+
+* 必要素材: ミネアス x10
+
+| エンチャント候補 (選択可能) |
+| :--- |
+| Str + 7<br>Agi + 7<br>Vit + 7<br>Int + 7<br>Dex + 7<br>Luk + 7<br>Special Str<br>Special Agi<br>Special Vit<br>Special Int<br>Special Dex<br>Special Luk<br>火属性付与(武器)<br>水属性付与(武器)<br>風属性付与(武器)<br>地属性付与(武器)<br>聖属性付与(武器)<br>闇属性付与(武器)<br>念属性付与(武器)<br>毒属性付与(武器)<br>英雄の凱歌<br>潜在解放(アークメイジVII)<br>潜在解放(アビスチェイサーIX)<br>潜在解放(インクイジターVI)<br>潜在解放(インペリアルガードVIII)<br>潜在解放(ウィンドホークVIII)<br>潜在解放(エレメンタルマスターVIII)<br>潜在解放(カーディナルIX)<br>潜在解放(シャドウクロスIX)<br>潜在解放(スピリットハンドラーIX)<br>潜在解放(ソウルアセティックVII)<br>潜在解放(ドラゴンナイトVII)<br>潜在解放(トルバドゥール&トルヴェールV)<br>潜在解放(ナイトウォッチVI)<br>潜在解放(バイオロVII)<br>潜在解放(ハイパーノービスIX)<br>潜在解放(マイスターVIII)<br>潜在解放(蜃気楼&不知火VI)<br>潜在解放(天帝VI)<br>潜在解放(アリテアII) |
 
 ---
 

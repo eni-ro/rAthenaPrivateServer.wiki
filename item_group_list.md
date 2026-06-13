@@ -20,6 +20,7 @@
 - [Rebellion](#rebellion)
 - [Kagerou/Oboro](#kagerouoboro)
 - [Spirit Handler](#spirit-handler)
+- [Druid](#druid)
 
 ---
 
@@ -76,7 +77,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [リヴァイアサンオーブ [1]](https://www.divine-pride.net/database/item/490678) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -107,6 +107,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -138,7 +139,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [白きカーリッツバーグ騎士団の籠手 [1]](https://www.divine-pride.net/database/item/490733) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -200,7 +200,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [パワーマシンアーム [1]](https://www.divine-pride.net/database/item/490602) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -230,6 +229,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -261,7 +261,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [レリックランタン [1]](https://www.divine-pride.net/database/item/490656) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -316,7 +315,6 @@
 | アクセ | [シャドウリチュアル [1]](https://www.divine-pride.net/database/item/490762) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -342,6 +340,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -371,7 +370,6 @@
 | アクセ | [イントゥジアビス [1]](https://www.divine-pride.net/database/item/490410) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -398,6 +396,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -431,7 +430,6 @@
 | アクセ | [ドロップオブセブンカラーズ [1]](https://www.divine-pride.net/database/item/490679) |
 | アクセ | [朱のリボンチャーム [1]](https://www.divine-pride.net/database/item/490902) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -458,6 +456,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -489,7 +488,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [ロードオブエレメンタル [1]](https://www.divine-pride.net/database/item/490359) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -515,6 +513,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -550,7 +549,6 @@
 | アクセ | [枢機卿の指輪 [1]](https://www.divine-pride.net/database/item/490244) |
 | アクセ右 | [アポテオシス [1]](https://www.divine-pride.net/database/item/490764) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -608,7 +606,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [火の聖霊石 [1]](https://www.divine-pride.net/database/item/490855) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -664,7 +661,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [リングオブアルテミス [1]](https://www.divine-pride.net/database/item/490471) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -691,6 +687,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -722,7 +719,6 @@
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -745,6 +741,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -774,7 +771,6 @@
 | 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -827,7 +823,6 @@
 | アクセ | [ポルックスリング [0]](https://www.divine-pride.net/database/item/32293) |
 | アクセ | [天涯極地の腕輪 [1]](https://www.divine-pride.net/database/item/490501) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -850,6 +845,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -881,7 +877,6 @@
 | アクセ | [プロキオンリング [0]](https://www.divine-pride.net/database/item/32294) |
 | アクセ | [五行封神陣 [1]](https://www.divine-pride.net/database/item/490481) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -935,7 +930,6 @@
 | アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
 | アクセ | [決闘者のゴールドコイン [1]](https://www.divine-pride.net/database/item/490523) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -959,6 +953,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
 | 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
@@ -994,7 +989,6 @@
 | アクセ | [螺旋風魔の宝珠 [1]](https://www.divine-pride.net/database/item/32262) |
 | アクセ | [螺旋風魔の宝珠 [1]](https://www.divine-pride.net/database/item/32262) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -1020,6 +1014,7 @@
 | 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
 | 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
 | 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
 | 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
 | 兜(中段) | [ぶくぶくハンティングゴーグル [1]](https://www.divine-pride.net/database/item/410065) |
 | 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
@@ -1057,7 +1052,6 @@
 | アクセ | [てちてちにゃんこのもこふわソックス [1]](https://www.divine-pride.net/database/item/490655) |
 | アクセ | [ぱかぱかにゃんこのぽかぽかソックス [1]](https://www.divine-pride.net/database/item/490705) |
 | アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
-| アクセ右 | [星座の印章 [1]](https://www.divine-pride.net/database/item/490131) |
 | アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
 | アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
 | アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
@@ -1066,6 +1060,62 @@
 | アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
 | アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [きらきらさんごのクリアチャーム [1]](https://www.divine-pride.net/database/item/490781) |
+| アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
+| アクセ左 | [創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490337) |
+
+## Druid
+
+| 装備部位(タイプ) | アイテム名 |
+| :--- | :--- |
+| 武器右手 | [アスタロトアックス [1]](https://www.divine-pride.net/database/item/520057) |
+| 武器右手 | [ウィワートゥス・フィデス・ネイチャーアックス [1]](https://www.divine-pride.net/database/item/520050) |
+| 武器右手 | [セプルクルム・ホノリス・アックス [1]](https://www.divine-pride.net/database/item/520056) |
+| 武器右手 | [セレスティアルアックス [0]](https://www.divine-pride.net/database/item/520058) |
+| 武器右手 | [ポエニテンティア・セキュリス [1]](https://www.divine-pride.net/database/item/520048) |
+| 兜(上段) | [セレスティアルダイアデム [0]](https://www.divine-pride.net/database/item/400907) |
+| 兜(上段) | [時間のサークレット(アリテア) [1]](https://www.divine-pride.net/database/item/400998) |
+| 兜(上段) | [暴食のクラウン(アリテア) [1]](https://www.divine-pride.net/database/item/401306) |
+| 兜(中段) | [ウィズダムコアヘッドフォン [1]](https://www.divine-pride.net/database/item/410302) |
+| 兜(中段) | [キングメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410260) |
+| 兜(中段) | [クイーンメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410177) |
+| 兜(中段) | [セレスティアルインテグリティ [1]](https://www.divine-pride.net/database/item/410506) |
+| 兜(中段) | [ナイトメアチェーン [1]](https://www.divine-pride.net/database/item/410626) |
+| 兜(中段) | [バリアントデビルズホーン [1]](https://www.divine-pride.net/database/item/410438) |
+| 兜(中段) | [プリンセスメロンヘッドフォン [1]](https://www.divine-pride.net/database/item/410175) |
+| 兜(中段) | [マジックセレスティアルグローブ [1]](https://www.divine-pride.net/database/item/410159) |
+| 兜(中段) | [リーブラオブジャッジメント [1]](https://www.divine-pride.net/database/item/410581) |
+| 兜(中段) | [偽神のイビルアイ [1]](https://www.divine-pride.net/database/item/410285) |
+| 兜(下段) | [コズミックコネクション [0]](https://www.divine-pride.net/database/item/420270) |
+| 兜(下段) | [セレスティアルヴァーチャー [0]](https://www.divine-pride.net/database/item/420507) |
+| 兜(下段) | [ソリッドステートレコグニション [0]](https://www.divine-pride.net/database/item/420617) |
+| 兜(下段) | [ルインテンペスト [0]](https://www.divine-pride.net/database/item/420746) |
+| 兜(下段) | [レイジングテンペスト [1]](https://www.divine-pride.net/database/item/420174) |
+| 鎧 | [コールオブテンペスタリー [1]](https://www.divine-pride.net/database/item/450559) |
+| 鎧 | [スクリーミングゴーストパーティ [1]](https://www.divine-pride.net/database/item/450338) |
+| 鎧 | [セトの恩寵 [1]](https://www.divine-pride.net/database/item/450309) |
+| 鎧 | [セレスティアルアーマー [0]](https://www.divine-pride.net/database/item/450462) |
+| 左手 | [カースドプリンスガード [1]](https://www.divine-pride.net/database/item/460089) |
+| 左手 | [シンボルオブエデン [1]](https://www.divine-pride.net/database/item/460050) |
+| 左手 | [ハルワタート [0]](https://www.divine-pride.net/database/item/28962) |
+| 左手 | [心外無刀 [1]](https://www.divine-pride.net/database/item/460088) |
+| 肩にかけるもの | [アルカナム・コルヴス・コラクス [1]](https://www.divine-pride.net/database/item/480657) |
+| 肩にかけるもの | [セレスティアルマント [0]](https://www.divine-pride.net/database/item/480592) |
+| 肩にかけるもの | [王冠をつけたシナモンのリュック [0]](https://www.divine-pride.net/database/item/480245) |
+| 靴 | [アーリースカイ・ロイヤルフェイバー [1]](https://www.divine-pride.net/database/item/470390) |
+| 靴 | [セレスティアルブーツ [0]](https://www.divine-pride.net/database/item/470351) |
+| 靴 | [デイブレイク・スターゲイザー [1]](https://www.divine-pride.net/database/item/470278) |
+| 靴 | [トゥーサイドダイヤモンドブーツ [1]](https://www.divine-pride.net/database/item/470243) |
+| 靴 | [マギアヴィタ [1]](https://www.divine-pride.net/database/item/470350) |
+| 靴 | [剣禅一如 [1]](https://www.divine-pride.net/database/item/470254) |
+| アクセ | [セレスティアルリング [1]](https://www.divine-pride.net/database/item/490746) |
+| アクセ右 | [グローバルライセンス [1]](https://www.divine-pride.net/database/item/490828) |
+| アクセ右 | [星座の印章(集中) [1]](https://www.divine-pride.net/database/item/490134) |
+| アクセ右 | [星座の印章(創造) [1]](https://www.divine-pride.net/database/item/490135) |
+| アクセ右 | [星座の印章(聡明) [1]](https://www.divine-pride.net/database/item/490137) |
+| アクセ右 | [星座の印章(体力) [1]](https://www.divine-pride.net/database/item/490133) |
+| アクセ右 | [星座の印章(魔力) [1]](https://www.divine-pride.net/database/item/490136) |
+| アクセ右 | [星座の印章(力) [1]](https://www.divine-pride.net/database/item/490132) |
+| アクセ左 | [オーバードライブランページ [1]](https://www.divine-pride.net/database/item/490545) |
 | アクセ左 | [覚醒創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490953) |
 | アクセ左 | [創星石のアミュレット [1]](https://www.divine-pride.net/database/item/490337) |
 
